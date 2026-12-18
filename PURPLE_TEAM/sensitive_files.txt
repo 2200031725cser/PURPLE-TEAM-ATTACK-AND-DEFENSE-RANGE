@@ -1,0 +1,14 @@
+PURPLE TEAM - SENSITIVE FILE PROTECTION
+
+Target: Alpine Linux Nginx Web Server
+Test file: /var/www/localhost/htdocs/.env
+
+Test content: SECRET_TEST_DATA
+
+HTTP request: GET /.env
+Expected result: HTTP 403 Forbidden
+Actual result: HTTP 403 Forbidden
+
+Conclusion:
+Nginx successfully blocks direct access to hidden files.
+Sensitive test data was not exposed through HTTP.

@@ -1,0 +1,31 @@
+BLUE TEAM - AUTOMATED THREAT DETECTION
+=================================================================
+Log file: BLUE_TEAM/03_log_monitoring/nginx_access_after_tests.log
+Total parsed requests: 30
+
+HTTP STATUS SUMMARY
+HTTP 200: 12
+HTTP 301: 8
+HTTP 304: 1
+HTTP 403: 5
+HTTP 404: 4
+
+SUSPICIOUS REQUESTS
+[ALERT] 127.0.0.1 | HEAD /config.bak | HTTP 403
+        Detection: Backup file access
+[ALERT] 192.168.56.1 | GET /admin | HTTP 404
+        Detection: Administrative path probe
+[ALERT] 192.168.56.1 | GET /config.bak | HTTP 403
+        Detection: Backup file access
+[ALERT] 192.168.56.1 | GET /backup | HTTP 404
+        Detection: Backup directory probe
+
+CLIENT ERROR ACTIVITY
+127.0.0.1: 4 responses with HTTP 403/404
+  [NOTICE] Multiple forbidden or not-found responses.
+  Review the requests; this may indicate reconnaissance.
+192.168.56.1: 5 responses with HTTP 403/404
+  [NOTICE] Multiple forbidden or not-found responses.
+  Review the requests; this may indicate reconnaissance.
+
+Detection completed.

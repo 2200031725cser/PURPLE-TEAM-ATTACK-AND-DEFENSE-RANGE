@@ -1,0 +1,15 @@
+PURPLE TEAM - FINAL NGINX STATUS VERIFICATION
+Date: Wed Nov 25 22:42:57 IST 2026
+
+===== CONFIGURATION TEST =====
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+
+===== SERVICE STATUS =====
+ * status: started
+
+===== LISTENING PORTS =====
+tcp        0      0 0.0.0.0:443             0.0.0.0:*               LISTEN      2401/nginx: master  
+tcp        0      0 0.0.0.0:80              0.0.0.0:*               LISTEN      2401/nginx: master  
+tcp6       0      0 :::443                  :::*                    LISTEN      2401/nginx: master  
+tcp6       0      0 :::80                   :::*                    LISTEN      2401/nginx: master  

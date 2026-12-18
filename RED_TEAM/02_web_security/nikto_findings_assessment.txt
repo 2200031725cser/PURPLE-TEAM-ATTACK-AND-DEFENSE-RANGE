@@ -1,0 +1,36 @@
+RED TEAM - NIKTO FINDINGS ASSESSMENT
+Target: 192.168.50.10
+Date: 27 November 2026
+
+SCAN SUMMARY
+Nikto version: 2.6.1
+Target port: 443
+Requests: 8227
+Connection errors: 0
+Reported observations: 3
+
+FINDING 1: MISSING PERMISSIONS-POLICY
+Observation: Permissions-Policy response header was not detected.
+Classification: Security hardening recommendation.
+
+FINDING 2: MISSING HSTS
+Observation: Strict-Transport-Security response header was not detected.
+Classification: Security hardening recommendation.
+
+FINDING 3: CERTIFICATE HOSTNAME MISMATCH
+Nikto observation: Reported hostname mismatch.
+Independent verification: OpenSSL confirmed that the certificate SAN
+contains IP addresses 192.168.50.10 and 192.168.56.101.
+Classification: False positive for the tested IP address.
+
+CERTIFICATE DETAILS
+Subject: CN=192.168.50.10
+Issuer: Self-signed
+Public key: RSA 2048
+Validity: 25 November 2026 to 25 November 2027
+SAN: 192.168.50.10, 192.168.56.101, localhost
+
+CONCLUSION
+The server uses HTTPS and a certificate valid for the tested IP.
+HSTS and Permissions-Policy are recommended hardening improvements.
+The Nikto certificate mismatch finding was not reproduced.

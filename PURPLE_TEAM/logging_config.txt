@@ -1,0 +1,2 @@
+12:error_log /var/log/nginx/error.log warn;
+98:	access_log /var/log/nginx/access.log main;

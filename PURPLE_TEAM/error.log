@@ -1,0 +1,5 @@
+2026/11/25 20:16:44 [emerg] 2384#2384: open() "/run/nginx/nginx.pid" failed (2: No such file or directory)
+2026/11/25 20:45:08 [emerg] 2478#2478: "server_tokens" directive is duplicate in /etc/nginx/nginx.conf:38
+2026/11/25 21:04:22 [emerg] 2552#2552: unexpected end of file, expecting "}" in /etc/nginx/http.d/default.conf:21
+2026/11/25 21:05:05 [error] 2575#2575: *7 directory index of "/var/www/localhost/htdocs/testdir/" is forbidden, client: 127.0.0.1, server: localhost, request: "GET /testdir/ HTTP/1.1", host: "127.0.0.1"
+2026/11/25 21:05:11 [error] 2575#2575: *8 directory index of "/var/www/localhost/htdocs/testdir/" is forbidden, client: 127.0.0.1, server: localhost, request: "GET /testdir/ HTTP/1.1", host: "127.0.0.1"

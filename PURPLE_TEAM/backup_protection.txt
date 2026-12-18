@@ -1,0 +1,13 @@
+PURPLE TEAM - BACKUP FILE PROTECTION
+
+Target: Alpine Linux Nginx Web Server
+Test file: /var/www/localhost/htdocs/config.bak
+Test content: CONFIDENTIAL_BACKUP_DATA
+
+HTTP request: GET /config.bak
+Expected result: HTTP 403 Forbidden
+Actual result: HTTP 403 Forbidden
+
+Conclusion:
+Nginx successfully blocks direct access to backup files.
+Confidential backup data is not exposed through HTTP.

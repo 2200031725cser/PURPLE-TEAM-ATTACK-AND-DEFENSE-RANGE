@@ -1,0 +1,4 @@
+# Nmap 7.99 scan initiated Fri Nov 27 17:22:14 2026 as: /usr/lib/nmap/nmap -sV -p 22,80,443 -oA /home/kali/RED_TEAM/01_reconnaissance/initial_service_scan 192.168.50.10
+Host: 192.168.50.10 ()	Status: Up
+Host: 192.168.50.10 ()	Ports: 22/open/tcp//ssh//OpenSSH 10.3 (protocol 2.0)/, 80/open/tcp//http//nginx/, 443/open/tcp//ssl|http//nginx/
+# Nmap done at Fri Nov 27 17:22:27 2026 -- 1 IP address (1 host up) scanned in 13.15 seconds

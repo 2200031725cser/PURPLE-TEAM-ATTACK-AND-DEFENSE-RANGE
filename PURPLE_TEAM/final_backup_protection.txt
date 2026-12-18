@@ -1,0 +1,17 @@
+PURPLE TEAM - FINAL BACKUP FILE PROTECTION TEST
+Date: Wed Nov 25 22:45:07 IST 2026
+
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0HTTP/1.1 403 Forbidden
+  0    146   0      0   0      0      0      0                              0  0    146   0      0   0      0      0      0                              0  0    146   0      0   0      0      0      0                              0
+Server: nginx
+Date: Wed, 25 Nov 2026 17:15:07 GMT
+Content-Type: text/html
+Content-Length: 146
+Connection: keep-alive
+X-Frame-Options: SAMEORIGIN
+X-Content-Type-Options: nosniff
+Referrer-Policy: strict-origin-when-cross-origin
+Content-Security-Policy: default-src 'self';
+

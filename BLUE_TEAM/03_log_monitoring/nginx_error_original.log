@@ -1,0 +1,14 @@
+2026/11/25 20:16:44 [emerg] 2384#2384: open() "/run/nginx/nginx.pid" failed (2: No such file or directory)
+2026/11/25 20:45:08 [emerg] 2478#2478: "server_tokens" directive is duplicate in /etc/nginx/nginx.conf:38
+2026/11/25 21:04:22 [emerg] 2552#2552: unexpected end of file, expecting "}" in /etc/nginx/http.d/default.conf:21
+2026/11/25 21:05:05 [error] 2575#2575: *7 directory index of "/var/www/localhost/htdocs/testdir/" is forbidden, client: 127.0.0.1, server: localhost, request: "GET /testdir/ HTTP/1.1", host: "127.0.0.1"
+2026/11/25 21:05:11 [error] 2575#2575: *8 directory index of "/var/www/localhost/htdocs/testdir/" is forbidden, client: 127.0.0.1, server: localhost, request: "GET /testdir/ HTTP/1.1", host: "127.0.0.1"
+2026/11/25 21:20:26 [error] 2630#2630: *15 access forbidden by rule, client: 127.0.0.1, server: localhost, request: "GET /.env HTTP/1.1", host: "127.0.0.1"
+2026/11/25 21:21:53 [error] 2630#2630: *16 access forbidden by rule, client: 127.0.0.1, server: localhost, request: "GET /config.bak HTTP/1.1", host: "127.0.0.1"
+2026/11/25 21:40:57 [error] 2728#2728: *31 access forbidden by rule, client: 127.0.0.1, server: localhost, request: "POST / HTTP/1.1", host: "127.0.0.1"
+2026/11/25 21:40:57 [error] 2728#2728: *32 access forbidden by rule, client: 127.0.0.1, server: localhost, request: "PUT / HTTP/1.1", host: "127.0.0.1"
+2026/11/25 21:40:57 [error] 2728#2728: *33 access forbidden by rule, client: 127.0.0.1, server: localhost, request: "DELETE / HTTP/1.1", host: "127.0.0.1"
+2026/11/25 21:40:57 [error] 2728#2728: *34 access forbidden by rule, client: 127.0.0.1, server: localhost, request: "OPTIONS / HTTP/1.1", host: "127.0.0.1"
+2026/11/25 22:44:10 [error] 2871#2871: *54 access forbidden by rule, client: 127.0.0.1, server: localhost, request: "HEAD /.env HTTP/1.1", host: "127.0.0.1"
+2026/11/25 22:45:07 [error] 2871#2871: *55 access forbidden by rule, client: 127.0.0.1, server: localhost, request: "HEAD /config.bak HTTP/1.1", host: "127.0.0.1"
+2026/11/25 22:45:51 [error] 2871#2871: *56 directory index of "/var/www/localhost/htdocs/final_testdir/" is forbidden, client: 127.0.0.1, server: localhost, request: "HEAD /final_testdir/ HTTP/1.1", host: "127.0.0.1"

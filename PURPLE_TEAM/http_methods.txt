@@ -1,0 +1,17 @@
+PURPLE TEAM - HTTP METHOD RESTRICTION TEST
+
+Target: http://127.0.0.1/
+
+GET: 200 OK - Allowed
+HEAD: 200 OK - Allowed
+POST: 403 Forbidden
+PUT: 403 Forbidden
+DELETE: 403 Forbidden
+OPTIONS: 403 Forbidden
+
+Security Control:
+Nginx limit_except GET HEAD is configured.
+
+Conclusion:
+Only GET and HEAD methods are permitted.
+Other tested HTTP methods are explicitly denied.

@@ -1,0 +1,39 @@
+BLUE TEAM - PACKET ANALYSIS REPORT
+
+Target Web Server: 192.168.56.101
+Monitoring Host: 192.168.56.1
+Monitoring Interface: vboxnet0
+Capture Tool: tcpdump
+
+1. HTTP ANALYSIS
+Port: 80
+Observed:
+- TCP connection established.
+- Client sent HTTP GET request.
+- Server responded with HTTP 301 Moved Permanently.
+- HTTP traffic was redirected to HTTPS.
+
+2. HTTPS ANALYSIS
+Port: 443
+Observed:
+- TCP three-way handshake completed.
+- TLS encrypted data exchanged between client and server.
+- Server returned encrypted response data.
+- Connection was subsequently closed.
+
+3. SECURITY OBSERVATIONS
+- HTTP-to-HTTPS redirection is functioning.
+- HTTPS communication is operational.
+- Application data transmitted through TLS is encrypted.
+- Packet metadata, including source and destination IP addresses and ports, remains observable.
+
+4. CONCLUSION
+Packet capture and analysis successfully demonstrated HTTP redirection
+and HTTPS communication between the Ubuntu monitoring host and the
+Alpine web server.
+
+Evidence:
+webserver_traffic.pcap
+http_analysis.txt
+https_analysis.txt
+full_packet_analysis.txt

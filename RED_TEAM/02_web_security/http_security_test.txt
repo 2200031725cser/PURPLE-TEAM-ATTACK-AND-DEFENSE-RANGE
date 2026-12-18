@@ -1,0 +1,37 @@
+RED TEAM - HTTP AND HTTPS SECURITY TEST
+Date: 27 November 2026
+Target: 192.168.50.10
+
+1. HTTP GET
+Result: HTTP 301 Moved Permanently
+Finding: HTTP redirects to HTTPS.
+
+2. HTTPS GET
+Result: HTTP 200 OK
+Finding: Website responds over HTTPS.
+
+3. HTTP POST
+Result: HTTP 301 Moved Permanently
+Finding: Redirects to HTTPS.
+
+4. HTTP OPTIONS
+Result: HTTP 301 Moved Permanently
+Finding: Redirects to HTTPS.
+
+5. HTTPS POST
+Result: HTTP 403 Forbidden
+Finding: POST method is denied.
+
+6. SECURITY HEADERS
+X-Frame-Options: SAMEORIGIN
+X-Content-Type-Options: nosniff
+Referrer-Policy: strict-origin-when-cross-origin
+Content-Security-Policy: default-src 'self';
+
+7. SERVER VERSION DISCLOSURE
+Server header: nginx
+Finding: Nginx version is not disclosed.
+
+CONCLUSION
+The tested HTTP-to-HTTPS redirect, HTTPS POST restriction,
+and configured security headers are functioning correctly.

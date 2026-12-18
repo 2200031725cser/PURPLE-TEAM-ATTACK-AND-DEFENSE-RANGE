@@ -1,0 +1,17 @@
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0HTTP/1.1 200 OK
+  0    225   0      0   0      0      0      0                              0  0    225   0      0   0      0      0      0                              0  0    225   0      0   0      0      0      0                              0
+Server: nginx
+Date: Wed, 25 Nov 2026 16:20:35 GMT
+Content-Type: text/html
+Content-Length: 225
+Last-Modified: Wed, 25 Nov 2026 14:46:25 GMT
+Connection: keep-alive
+ETag: "6b06f4c1-e1"
+X-Frame-Options: SAMEORIGIN
+X-Content-Type-Options: nosniff
+Referrer-Policy: strict-origin-when-cross-origin
+Content-Security-Policy: default-src 'self';
+Accept-Ranges: bytes
+

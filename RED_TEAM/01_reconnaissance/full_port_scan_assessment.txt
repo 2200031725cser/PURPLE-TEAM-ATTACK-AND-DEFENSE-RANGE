@@ -1,0 +1,27 @@
+RED TEAM - FULL TCP PORT SCAN ASSESSMENT
+Date: 28 November 2026
+Target: 192.168.50.10
+Tool: Nmap 7.99
+
+SCAN SCOPE
+All 65,535 TCP ports.
+
+RESULTS
+22/tcp  OPEN  SSH
+80/tcp  OPEN  HTTP
+443/tcp OPEN  HTTPS
+
+65,532 TCP ports were reported closed.
+
+ASSESSMENT
+Only three TCP ports were found open.
+The results match the services identified in the initial
+service scan.
+
+CONCLUSION
+The target exposes SSH, HTTP and HTTPS over TCP.
+No additional open TCP services were discovered.
+
+LIMITATION
+This assessment covers TCP ports only. UDP services
+were not tested.

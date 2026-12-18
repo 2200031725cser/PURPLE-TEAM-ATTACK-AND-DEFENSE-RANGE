@@ -1,0 +1,12 @@
+PURPLE TEAM - WEB RECONNAISSANCE TEST
+
+Target: Alpine Linux Nginx Web Server
+IP: 192.168.56.101
+
+Test 1: /admin       - HTTP 404
+Test 2: /.env        - HTTP 404
+Test 3: /config.php  - HTTP 404
+Test 4: /backup      - HTTP 404
+
+Result: No sensitive files exposed.
+All requests recorded in Nginx access log.

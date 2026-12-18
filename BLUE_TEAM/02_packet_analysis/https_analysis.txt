@@ -1,0 +1,24 @@
+18:50:32.865897 IP 192.168.56.1.34784 > 192.168.56.101.443: Flags [S], seq 3921344167, win 64240, options [mss 1460,sackOK,TS val 4259478121 ecr 0,nop,wscale 10], length 0
+18:50:32.866192 IP 192.168.56.101.443 > 192.168.56.1.34784: Flags [S.], seq 3013942243, ack 3921344168, win 65160, options [mss 1460,sackOK,TS val 2698549697 ecr 4259478121,nop,wscale 7], length 0
+18:50:32.866215 IP 192.168.56.1.34784 > 192.168.56.101.443: Flags [.], ack 1, win 63, options [nop,nop,TS val 4259478122 ecr 2698549697], length 0
+18:50:32.867076 IP 192.168.56.1.34784 > 192.168.56.101.443: Flags [P.], seq 1:1553, ack 1, win 63, options [nop,nop,TS val 4259478122 ecr 2698549697], length 1552
+18:50:32.867565 IP 192.168.56.101.443 > 192.168.56.1.34784: Flags [.], ack 1553, win 497, options [nop,nop,TS val 2698549699 ecr 4259478122], length 0
+18:50:32.871041 IP 192.168.56.101.443 > 192.168.56.1.34784: Flags [P.], seq 1:2675, ack 1553, win 501, options [nop,nop,TS val 2698549702 ecr 4259478122], length 2674
+18:50:32.871058 IP 192.168.56.1.34784 > 192.168.56.101.443: Flags [.], ack 2675, win 68, options [nop,nop,TS val 4259478126 ecr 2698549702], length 0
+18:50:32.872423 IP 192.168.56.1.34784 > 192.168.56.101.443: Flags [P.], seq 1553:1560, ack 2675, win 68, options [nop,nop,TS val 4259478128 ecr 2698549702], length 7
+18:50:32.872515 IP 192.168.56.1.34784 > 192.168.56.101.443: Flags [R.], seq 1560, ack 2675, win 68, options [nop,nop,TS val 4259478128 ecr 2698549702], length 0
+18:50:33.047567 IP 192.168.56.1.34796 > 192.168.56.101.443: Flags [S], seq 371704191, win 64240, options [mss 1460,sackOK,TS val 3607556251 ecr 0,nop,wscale 10], length 0
+18:50:33.048173 IP 192.168.56.101.443 > 192.168.56.1.34796: Flags [S.], seq 2872199458, ack 371704192, win 65160, options [mss 1460,sackOK,TS val 2767111284 ecr 3607556251,nop,wscale 7], length 0
+18:50:33.048207 IP 192.168.56.1.34796 > 192.168.56.101.443: Flags [.], ack 1, win 63, options [nop,nop,TS val 3607556252 ecr 2767111284], length 0
+18:50:33.048836 IP 192.168.56.1.34796 > 192.168.56.101.443: Flags [P.], seq 1:1534, ack 1, win 63, options [nop,nop,TS val 3607556252 ecr 2767111284], length 1533
+18:50:33.049394 IP 192.168.56.101.443 > 192.168.56.1.34796: Flags [.], ack 1534, win 498, options [nop,nop,TS val 2767111286 ecr 3607556252], length 0
+18:50:33.051536 IP 192.168.56.101.443 > 192.168.56.1.34796: Flags [P.], seq 1:2660, ack 1534, win 500, options [nop,nop,TS val 2767111288 ecr 3607556252], length 2659
+18:50:33.051552 IP 192.168.56.1.34796 > 192.168.56.101.443: Flags [.], ack 2660, win 68, options [nop,nop,TS val 3607556255 ecr 2767111288], length 0
+18:50:33.052784 IP 192.168.56.1.34796 > 192.168.56.101.443: Flags [P.], seq 1534:1614, ack 2660, win 68, options [nop,nop,TS val 3607556256 ecr 2767111288], length 80
+18:50:33.052847 IP 192.168.56.1.34796 > 192.168.56.101.443: Flags [P.], seq 1614:1754, ack 2660, win 68, options [nop,nop,TS val 3607556256 ecr 2767111288], length 140
+18:50:33.053720 IP 192.168.56.101.443 > 192.168.56.1.34796: Flags [P.], seq 2660:2739, ack 1754, win 499, options [nop,nop,TS val 2767111290 ecr 3607556256], length 79
+18:50:33.053953 IP 192.168.56.101.443 > 192.168.56.1.34796: Flags [P.], seq 2739:2818, ack 1754, win 500, options [nop,nop,TS val 2767111290 ecr 3607556256], length 79
+18:50:33.053976 IP 192.168.56.1.34796 > 192.168.56.101.443: Flags [.], ack 2818, win 68, options [nop,nop,TS val 3607556257 ecr 2767111290], length 0
+18:50:33.059495 IP 192.168.56.101.443 > 192.168.56.1.34796: Flags [P.], seq 2818:3448, ack 1754, win 500, options [nop,nop,TS val 2767111296 ecr 3607556257], length 630
+18:50:33.059527 IP 192.168.56.101.443 > 192.168.56.1.34796: Flags [FP.], seq 3448:3472, ack 1754, win 500, options [nop,nop,TS val 2767111296 ecr 3607556257], length 24
+18:50:33.063968 IP 192.168.56.1.34796 > 192.168.56.101.443: Flags [R.], seq 1754, ack 3473, win 71, options [nop,nop,TS val 3607556267 ecr 2767111296], length 0

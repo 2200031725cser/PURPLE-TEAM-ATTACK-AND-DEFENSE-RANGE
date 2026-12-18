@@ -1,0 +1,48 @@
+BLUE TEAM - NGINX LOG MONITORING REPORT
+
+Target: Alpine Linux Web Server
+Server IP: 192.168.56.101
+Web Server: Nginx
+
+1. SUCCESSFUL REQUESTS
+HTTP status 200:
+Homepage requests completed successfully.
+
+2. HTTP REDIRECTION
+HTTP status 301:
+Requests were redirected from HTTP to HTTPS.
+
+3. CACHED RESPONSE
+HTTP status 304:
+The browser reused a previously cached response.
+
+4. NOT FOUND
+HTTP status 404:
+The requested favicon was not found.
+
+5. BLOCKED REQUESTS
+HTTP status 403:
+Attempts to access sensitive files and directories were blocked.
+Examples:
+- /.env
+- /config.bak
+- /final_testdir/
+
+6. DISALLOWED HTTP METHODS
+The Nginx error log recorded blocked:
+- POST
+- PUT
+- DELETE
+- OPTIONS
+
+7. SECURITY CONCLUSION
+Nginx logging provides visibility into successful requests,
+missing resources, forbidden access attempts, and disallowed
+HTTP methods.
+
+The observed sensitive-file and HTTP-method requests demonstrate
+that the configured server restrictions are being enforced.
+
+Evidence:
+nginx_access_original.log
+nginx_error_original.log

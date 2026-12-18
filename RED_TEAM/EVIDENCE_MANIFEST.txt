@@ -1,0 +1,35 @@
+RED TEAM - EVIDENCE MANIFEST
+Project: Purple Team Cybersecurity Project
+Target: 192.168.50.10
+Platform: Kali Linux
+Date: 28 November 2026
+
+01_RECONNAISSANCE
+- Initial Nmap service scan
+- Nmap web security and TLS scan
+- Full TCP port scan
+- Full port scan assessment
+
+02_WEB_SECURITY
+- HTTP and HTTPS security tests
+- Nikto scan output
+- Nikto findings assessment
+- Certificate verification
+- Sensitive path testing
+- Directory access testing
+
+03_SCREENSHOTS
+- 01_initial_scan.png
+- 02_full_port_scan.png
+- 03_web_security_scan.png
+- 04_http_https_tests.png
+- 05_nikto_findings.png
+- 06_sensitive_paths.png
+
+FINAL DELIVERABLE
+- RED_TEAM_FINAL_REPORT.md
+
+All testing was conducted against the authorized
+isolated laboratory target.
+
+No successful compromise was demonstrated.

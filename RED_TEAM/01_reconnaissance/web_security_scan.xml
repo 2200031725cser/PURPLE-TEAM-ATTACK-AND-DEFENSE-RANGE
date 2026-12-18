@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.99 scan initiated Fri Nov 27 17:23:05 2026 as: /usr/lib/nmap/nmap -sV -p 80,443 -&#45;script http-title,http-server-header,http-methods,ssl-cert,ssl-enum-ciphers -oA /home/kali/RED_TEAM/01_reconnaissance/web_security_scan 192.168.50.10 -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -sV -p 80,443 -&#45;script http-title,http-server-header,http-methods,ssl-cert,ssl-enum-ciphers -oA /home/kali/RED_TEAM/01_reconnaissance/web_security_scan 192.168.50.10" start="1795818185" startstr="Fri Nov 27 17:23:05 2026" version="7.99" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="2" services="80,443"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<hosthint><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.50.10" addrtype="ipv4"/>
+<address addr="08:00:27:46:16:05" addrtype="mac" vendor="Oracle VirtualBox virtual NIC"/>
+<hostnames>
+</hostnames>
+</hosthint>
+<host starttime="1795818185" endtime="1795818198"><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.50.10" addrtype="ipv4"/>
+<address addr="08:00:27:46:16:05" addrtype="mac" vendor="Oracle VirtualBox virtual NIC"/>
+<hostnames>
+</hostnames>
+<ports><port protocol="tcp" portid="80"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="http" product="nginx" method="probed" conf="10"><cpe>cpe:/a:igor_sysoev:nginx</cpe></service><script id="http-methods" output="&#xa;  Supported Methods: GET HEAD POST OPTIONS"><table key="Supported Methods">
+<elem>GET</elem>
+<elem>HEAD</elem>
+<elem>POST</elem>
+<elem>OPTIONS</elem>
+</table>
+</script><script id="http-title" output="Did not follow redirect to https://192.168.50.10/"><elem key="redirect_url">https://192.168.50.10/</elem>
+</script></port>
+<port protocol="tcp" portid="443"><state state="open" reason="syn-ack" reason_ttl="64"/><service name="http" product="nginx" tunnel="ssl" method="probed" conf="10"><cpe>cpe:/a:igor_sysoev:nginx</cpe></service><script id="ssl-cert" output="Subject: commonName=192.168.50.10/organizationName=PurpleTeam/stateOrProvinceName=Telangana/countryName=IN&#xa;Subject Alternative Name: IP Address:192.168.50.10, IP Address:192.168.56.101, DNS:localhost&#xa;Issuer: commonName=192.168.50.10/organizationName=PurpleTeam/stateOrProvinceName=Telangana/countryName=IN&#xa;Public Key type: rsa&#xa;Public Key bits: 2048&#xa;Signature Algorithm: sha256WithRSAEncryption&#xa;Not valid before: 2026-11-25T16:13:47&#xa;Not valid after:  2027-11-25T16:13:47&#xa;MD5:     16b3 9d80 828d cae5 244c 949d f24f d4f1&#xa;SHA-1:   358f 010a 2221 2d60 f73b f1a1 2ad2 52db 68e9 a88b&#xa;SHA-256: edad fb91 8ac2 e9ce bc10 1fe0 f29e a49e 7437 fd5d 2820 e971 81b2 123f cf86 a861"><table key="subject">
+<elem key="commonName">192.168.50.10</elem>
+<elem key="countryName">IN</elem>
+<elem key="localityName">Hyderabad</elem>
+<elem key="organizationName">PurpleTeam</elem>
+<elem key="organizationalUnitName">SecurityLab</elem>
+<elem key="stateOrProvinceName">Telangana</elem>
+</table>
+<table key="issuer">
+<elem key="commonName">192.168.50.10</elem>
+<elem key="countryName">IN</elem>
+<elem key="localityName">Hyderabad</elem>
+<elem key="organizationName">PurpleTeam</elem>
+<elem key="organizationalUnitName">SecurityLab</elem>
+<elem key="stateOrProvinceName">Telangana</elem>
+</table>
+<table key="pubkey">
+<elem key="type">rsa</elem>
+<elem key="bits">2048</elem>
+<elem key="modulus">9DE7F406824FCB276372A265746F12B0BB3326C17B301839166B29F3F49B851E1274792E2DD2C58121318717312C32F33ED32922863C02067A46E816F25FD1DD983DC8DA9F6B97F02AD0F26B1246443DA9A61EBCBA089BEA8A195BEC5557B985622875198A88FE147DD69D665A1419747973CD137540EB72EB6E9A85180C35307954ADB99ECB3A140E5ADC35B32D06DA5315A8D5555D5621D006876B333AA68DC7EE8D6A664C0B1D1A831046A0284BCD899EDA7BCE9569505BF950E89DCE52ECC658B6E05128CBF2F82E1CDC9429131730F7A7038A60E9E9A35B466BCDB79DF659EC97F4523B6920867330E88E56EDD42468E67CC6C6B0CA6261697E882BD7B1</elem>
+<elem key="exponent">65537</elem>
+</table>
+<table key="extensions">
+<table>
+<elem key="name">X509v3 Subject Key Identifier</elem>
+<elem key="value">11:23:58:A8:36:11:2D:92:93:1A:94:2E:8E:7E:EC:8E:ED:83:0F:2E</elem>
+</table>
+<table>
+<elem key="name">X509v3 Authority Key Identifier</elem>
+<elem key="value">11:23:58:A8:36:11:2D:92:93:1A:94:2E:8E:7E:EC:8E:ED:83:0F:2E</elem>
+</table>
+<table>
+<elem key="name">X509v3 Basic Constraints</elem>
+<elem key="value">CA:TRUE</elem>
+<elem key="critical">true</elem>
+</table>
+<table>
+<elem key="name">X509v3 Subject Alternative Name</elem>
+<elem key="value">IP Address:192.168.50.10, IP Address:192.168.56.101, DNS:localhost</elem>
+</table>
+</table>
+<elem key="sig_algo">sha256WithRSAEncryption</elem>
+<table key="validity">
+<elem key="notBefore">2026-11-25T16:13:47</elem>
+<elem key="notAfter">2027-11-25T16:13:47</elem>
+</table>
+<elem key="md5">16b39d80828dcae5244c949df24fd4f1</elem>
+<elem key="sha1">358f010a22212d60f73bf1a12ad252db68e9a88b</elem>
+<elem key="sha256">edadfb918ac2e9cebc101fe0f29ea49e7437fd5d2820e97181b2123fcf86a861</elem>
+<elem key="pem">-&#45;&#45;&#45;&#45;BEGIN CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;MIID8zCCAtugAwIBAgIUFAPUiMWYVL/Lp+H3yA+ytW2cG/UwDQYJKoZIhvcNAQEL&#xa;BQAweDELMAkGA1UEBhMCSU4xEjAQBgNVBAgMCVRlbGFuZ2FuYTESMBAGA1UEBwwJ&#xa;SHlkZXJhYmFkMRMwEQYDVQQKDApQdXJwbGVUZWFtMRQwEgYDVQQLDAtTZWN1cml0&#xa;eUxhYjEWMBQGA1UEAwwNMTkyLjE2OC41MC4xMDAeFw0yNjExMjUxNjEzNDdaFw0y&#xa;NzExMjUxNjEzNDdaMHgxCzAJBgNVBAYTAklOMRIwEAYDVQQIDAlUZWxhbmdhbmEx&#xa;EjAQBgNVBAcMCUh5ZGVyYWJhZDETMBEGA1UECgwKUHVycGxlVGVhbTEUMBIGA1UE&#xa;CwwLU2VjdXJpdHlMYWIxFjAUBgNVBAMMDTE5Mi4xNjguNTAuMTAwggEiMA0GCSqG&#xa;SIb3DQEBAQUAA4IBDwAwggEKAoIBAQCd5/QGgk/LJ2NyomV0bxKwuzMmwXswGDkW&#xa;aynz9JuFHhJ0eS4t0sWBITGHFzEsMvM+0ykihjwCBnpG6BbyX9HdmD3I2p9rl/Aq&#xa;0PJrEkZEPammHry6CJvqihlb7FVXuYViKHUZioj+FH3WnWZaFBl0eXPNE3VA63Lr&#xa;bpqFGAw1MHlUrbmeyzoUDlrcNbMtBtpTFajVVV1WIdAGh2szOqaNx+6NamZMCx0a&#xa;gxBGoChLzYme2nvOlWlQW/lQ6J3OUuzGWLbgUSjL8vguHNyUKRMXMPenA4pg6emj&#xa;W0Zrzbed9lnsl/RSO2kghnMw6I5W7dQkaOZ8xsawymJhaX6IK9exAgMBAAGjdTBz&#xa;MB0GA1UdDgQWBBQRI1ioNhEtkpMalC6OfuyO7YMPLjAfBgNVHSMEGDAWgBQRI1io&#xa;NhEtkpMalC6OfuyO7YMPLjAPBgNVHRMBAf8EBTADAQH/MCAGA1UdEQQZMBeHBMCo&#xa;MgqHBMCoOGWCCWxvY2FsaG9zdDANBgkqhkiG9w0BAQsFAAOCAQEAGXfFMLpcp4KH&#xa;/LWmHLvGKpwSan6wPK1Gip74GxYZlIX1eLdEBcJEn+BYS4myWfQnQISc/h3X4w5h&#xa;syRuzFz7jv/lh59NQHN/MfDaYHZfuZG+sCAZgLMcaNWxb3vA2bosmDOwCfGnOiDI&#xa;T1S4i7FyIBiDqJPlXe3qJGepAXdwgaCLUX4pX2yVfi4q2ZQBuvIsD8Tw4KZmJliI&#xa;j/oPLx1hA5ax5iCMDmi1+721YBflXG/TMOO1hHaEV5+2UVlj4fLevDoZ2SdaUNQX&#xa;LemRCbVagJ9xBILtON+lLjZ2wIRJ5dHyH4b6mtsVevN2geaXMIB8cdPYzt1LcMlT&#xa;4C5KaVLYjQ==&#xa;-&#45;&#45;&#45;&#45;END CERTIFICATE-&#45;&#45;&#45;&#45;&#xa;</elem>
+</script><script id="ssl-enum-ciphers" output="&#xa;  TLSv1.2: &#xa;    ciphers: &#xa;      TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384 (ecdh_x25519) - A&#xa;      TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256 (ecdh_x25519) - A&#xa;      TLS_ECDHE_RSA_WITH_ARIA_256_GCM_SHA384 (ecdh_x25519) - A&#xa;      TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256 (ecdh_x25519) - A&#xa;      TLS_ECDHE_RSA_WITH_ARIA_128_GCM_SHA256 (ecdh_x25519) - A&#xa;      TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA384 (ecdh_x25519) - A&#xa;      TLS_ECDHE_RSA_WITH_CAMELLIA_256_CBC_SHA384 (ecdh_x25519) - A&#xa;      TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256 (ecdh_x25519) - A&#xa;      TLS_ECDHE_RSA_WITH_CAMELLIA_128_CBC_SHA256 (ecdh_x25519) - A&#xa;      TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA (ecdh_x25519) - A&#xa;      TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA (ecdh_x25519) - A&#xa;      TLS_RSA_WITH_AES_256_GCM_SHA384 (rsa 2048) - A&#xa;      TLS_RSA_WITH_AES_256_CCM (rsa 2048) - A&#xa;      TLS_RSA_WITH_ARIA_256_GCM_SHA384 (rsa 2048) - A&#xa;      TLS_RSA_WITH_AES_128_GCM_SHA256 (rsa 2048) - A&#xa;      TLS_RSA_WITH_AES_128_CCM (rsa 2048) - A&#xa;      TLS_RSA_WITH_ARIA_128_GCM_SHA256 (rsa 2048) - A&#xa;      TLS_RSA_WITH_AES_256_CBC_SHA256 (rsa 2048) - A&#xa;      TLS_RSA_WITH_CAMELLIA_256_CBC_SHA256 (rsa 2048) - A&#xa;      TLS_RSA_WITH_AES_128_CBC_SHA256 (rsa 2048) - A&#xa;      TLS_RSA_WITH_CAMELLIA_128_CBC_SHA256 (rsa 2048) - A&#xa;      TLS_RSA_WITH_AES_256_CBC_SHA (rsa 2048) - A&#xa;      TLS_RSA_WITH_CAMELLIA_256_CBC_SHA (rsa 2048) - A&#xa;      TLS_RSA_WITH_AES_128_CBC_SHA (rsa 2048) - A&#xa;      TLS_RSA_WITH_CAMELLIA_128_CBC_SHA (rsa 2048) - A&#xa;    compressors: &#xa;      NULL&#xa;    cipher preference: server&#xa;  TLSv1.3: &#xa;    ciphers: &#xa;      TLS_AKE_WITH_AES_256_GCM_SHA384 (X25519MLKEM768) - A&#xa;      TLS_AKE_WITH_CHACHA20_POLY1305_SHA256 (X25519MLKEM768) - A&#xa;      TLS_AKE_WITH_AES_128_GCM_SHA256 (X25519MLKEM768) - A&#xa;    cipher preference: server&#xa;  least strength: A"><table key="TLSv1.2">
+<table key="ciphers">
+<table>
+<elem key="kex_info">ecdh_x25519</elem>
+<elem key="name">TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384</elem>
+<elem key="strength">A</elem>
+</table>
+<table>
+<elem key="kex_info">ecdh_x25519</elem>
+<elem key="name">TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256</elem>
+<elem key="strength">A</elem>
+</table>
+<table>
+<elem key="kex_info">ecdh_x25519</elem>
+<elem key="name">TLS_ECDHE_RSA_WITH_ARIA_256_GCM_SHA384</elem>
+<elem key="strength">A</elem>
+</table>
+<table>
+<elem key="kex_info">ecdh_x25519</elem>
+<elem key="name">TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256</elem>
+<elem key="strength">A</elem>
+</table>
+<table>
+<elem key="kex_info">ecdh_x25519</elem>
+<elem key="name">TLS_ECDHE_RSA_WITH_ARIA_128_GCM_SHA256</elem>
+<elem key="strength">A</elem>
+</table>
+<table>
+<elem key="kex_info">ecdh_x25519</elem>
+<elem key="name">TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA384</elem>
+<elem key="strength">A</elem>
+</table>
+<table>
+<elem key="kex_info">ecdh_x25519</elem>
+<elem key="name">TLS_ECDHE_RSA_WITH_CAMELLIA_256_CBC_SHA384</elem>
+<elem key="strength">A</elem>
+</table>
+<table>
+<elem key="kex_info">ecdh_x25519</elem>
+<elem key="name">TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256</elem>
+<elem key="strength">A</elem>
+</table>
+<table>
+<elem key="kex_info">ecdh_x25519</elem>
+<elem key="name">TLS_ECDHE_RSA_WITH_CAMELLIA_128_CBC_SHA256</elem>
+<elem key="strength">A</elem>
+</table>
+<table>
+<elem key="kex_info">ecdh_x25519</elem>
+<elem key="name">TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA</elem>
+<elem key="strength">A</elem>
+</table>
+<table>
+<elem key="kex_info">ecdh_x25519</elem>
+<elem key="name">TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA</elem>
+<elem key="strength">A</elem>
+</table>
+<table>
+<elem key="kex_info">rsa 2048</elem>
+<elem key="name">TLS_RSA_WITH_AES_256_GCM_SHA384</elem>
+<elem key="strength">A</elem>
+</table>
+<table>
+<elem key="kex_info">rsa 2048</elem>
+<elem key="name">TLS_RSA_WITH_AES_256_CCM</elem>
+<elem key="strength">A</elem>
+</table>
+<table>
+<elem key="kex_info">rsa 2048</elem>
+<elem key="name">TLS_RSA_WITH_ARIA_256_GCM_SHA384</elem>
+<elem key="strength">A</elem>
+</table>
+<table>
+<elem key="kex_info">rsa 2048</elem>
+<elem key="name">TLS_RSA_WITH_AES_128_GCM_SHA256</elem>
+<elem key="strength">A</elem>
+</table>
+<table>
+<elem key="kex_info">rsa 2048</elem>
+<elem key="name">TLS_RSA_WITH_AES_128_CCM</elem>
+<elem key="strength">A</elem>
+</table>
+<table>
+<elem key="kex_info">rsa 2048</elem>
+<elem key="name">TLS_RSA_WITH_ARIA_128_GCM_SHA256</elem>
+<elem key="strength">A</elem>
+</table>
+<table>
+<elem key="kex_info">rsa 2048</elem>
+<elem key="name">TLS_RSA_WITH_AES_256_CBC_SHA256</elem>
+<elem key="strength">A</elem>
+</table>
+<table>
+<elem key="kex_info">rsa 2048</elem>
+<elem key="name">TLS_RSA_WITH_CAMELLIA_256_CBC_SHA256</elem>
+<elem key="strength">A</elem>
+</table>
+<table>
+<elem key="kex_info">rsa 2048</elem>
+<elem key="name">TLS_RSA_WITH_AES_128_CBC_SHA256</elem>
+<elem key="strength">A</elem>
+</table>
+<table>
+<elem key="kex_info">rsa 2048</elem>
+<elem key="name">TLS_RSA_WITH_CAMELLIA_128_CBC_SHA256</elem>
+<elem key="strength">A</elem>
+</table>
+<table>
+<elem key="kex_info">rsa 2048</elem>
+<elem key="name">TLS_RSA_WITH_AES_256_CBC_SHA</elem>
+<elem key="strength">A</elem>
+</table>
+<table>
+<elem key="kex_info">rsa 2048</elem>
+<elem key="name">TLS_RSA_WITH_CAMELLIA_256_CBC_SHA</elem>
+<elem key="strength">A</elem>
+</table>
+<table>
+<elem key="kex_info">rsa 2048</elem>
+<elem key="name">TLS_RSA_WITH_AES_128_CBC_SHA</elem>
+<elem key="strength">A</elem>
+</table>
+<table>
+<elem key="kex_info">rsa 2048</elem>
+<elem key="name">TLS_RSA_WITH_CAMELLIA_128_CBC_SHA</elem>
+<elem key="strength">A</elem>
+</table>
+</table>
+<table key="compressors">
+<elem>NULL</elem>
+</table>
+<elem key="cipher preference">server</elem>
+</table>
+<table key="TLSv1.3">
+<table key="ciphers">
+<table>
+<elem key="kex_info">X25519MLKEM768</elem>
+<elem key="name">TLS_AKE_WITH_AES_256_GCM_SHA384</elem>
+<elem key="strength">A</elem>
+</table>
+<table>
+<elem key="kex_info">X25519MLKEM768</elem>
+<elem key="name">TLS_AKE_WITH_CHACHA20_POLY1305_SHA256</elem>
+<elem key="strength">A</elem>
+</table>
+<table>
+<elem key="kex_info">X25519MLKEM768</elem>
+<elem key="name">TLS_AKE_WITH_AES_128_GCM_SHA256</elem>
+<elem key="strength">A</elem>
+</table>
+</table>
+<elem key="cipher preference">server</elem>
+</table>
+<elem key="least strength">A</elem>
+</script><script id="http-title" output="Purple Team Lab"><elem key="title">Purple Team Lab</elem>
+</script><script id="http-methods" output="&#xa;  Supported Methods: GET HEAD"><table key="Supported Methods">
+<elem>GET</elem>
+<elem>HEAD</elem>
+</table>
+</script></port>
+</ports>
+<times srtt="1138" rttvar="2945" to="100000"/>
+</host>
+<runstats><finished time="1795818198" timestr="Fri Nov 27 17:23:18 2026" summary="Nmap done at Fri Nov 27 17:23:18 2026; 1 IP address (1 host up) scanned in 13.50 seconds" elapsed="13.50" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

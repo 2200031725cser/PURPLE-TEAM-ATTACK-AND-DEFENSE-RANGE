@@ -1,0 +1,20 @@
+RED TEAM - SENSITIVE PATH TEST
+Date: 28 November 2026
+Target: 192.168.50.10
+
+PATH TEST RESULTS
+
+/admin       HTTP 404
+/.env        HTTP 403
+/config.bak  HTTP 403
+/backup      HTTP 404
+/            HTTP 200
+
+ASSESSMENT
+The .env and backup configuration file requests were denied.
+Administrative and backup paths returned 404.
+The main website returned HTTP 200.
+
+CONCLUSION
+The tested sensitive-file access restrictions are functioning.
+No sensitive file disclosure was observed in these tests.

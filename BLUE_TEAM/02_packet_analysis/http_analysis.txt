@@ -1,0 +1,10 @@
+18:50:32.863529 IP 192.168.56.1.38048 > 192.168.56.101.80: Flags [S], seq 435648084, win 64240, options [mss 1460,sackOK,TS val 2037606539 ecr 0,nop,wscale 10], length 0
+18:50:32.864175 IP 192.168.56.101.80 > 192.168.56.1.38048: Flags [S.], seq 3467610790, ack 435648085, win 65160, options [mss 1460,sackOK,TS val 3923779410 ecr 2037606539,nop,wscale 7], length 0
+18:50:32.864216 IP 192.168.56.1.38048 > 192.168.56.101.80: Flags [.], ack 1, win 63, options [nop,nop,TS val 2037606540 ecr 3923779410], length 0
+18:50:32.864341 IP 192.168.56.1.38048 > 192.168.56.101.80: Flags [P.], seq 1:119, ack 1, win 63, options [nop,nop,TS val 2037606540 ecr 3923779410], length 118: HTTP: GET / HTTP/1.1
+18:50:32.864805 IP 192.168.56.101.80 > 192.168.56.1.38048: Flags [.], ack 119, win 509, options [nop,nop,TS val 3923779411 ecr 2037606540], length 0
+18:50:32.864952 IP 192.168.56.101.80 > 192.168.56.1.38048: Flags [P.], seq 1:349, ack 119, win 509, options [nop,nop,TS val 3923779411 ecr 2037606540], length 348: HTTP: HTTP/1.1 301 Moved Permanently
+18:50:32.864964 IP 192.168.56.1.38048 > 192.168.56.101.80: Flags [.], ack 349, win 63, options [nop,nop,TS val 2037606540 ecr 3923779411], length 0
+18:50:32.865618 IP 192.168.56.1.38048 > 192.168.56.101.80: Flags [F.], seq 119, ack 349, win 63, options [nop,nop,TS val 2037606541 ecr 3923779411], length 0
+18:50:32.866237 IP 192.168.56.101.80 > 192.168.56.1.38048: Flags [F.], seq 349, ack 120, win 509, options [nop,nop,TS val 3923779412 ecr 2037606541], length 0
+18:50:32.866249 IP 192.168.56.1.38048 > 192.168.56.101.80: Flags [.], ack 350, win 63, options [nop,nop,TS val 2037606542 ecr 3923779412], length 0

@@ -1,0 +1,24 @@
+RED TEAM - DIRECTORY ACCESS TEST
+Date: 28 November 2026
+Target: 192.168.50.10
+
+TEST 1: MAIN WEBSITE
+Path: /
+Response: HTTP 200 OK
+
+TEST 2: TEST DIRECTORY
+Path: /testdir/
+Response: HTTP 404 Not Found
+
+TEST 3: PURPLE TEAM TEST DIRECTORY
+Path: /final_testdir/
+Response: HTTP 404 Not Found
+
+ASSESSMENT
+Both tested directory paths returned HTTP 404.
+The responses do not independently establish whether directory
+listing is disabled because the requested directories were not found.
+
+CONCLUSION
+Directory listing protection requires further verification
+using an existing directory without an index file.

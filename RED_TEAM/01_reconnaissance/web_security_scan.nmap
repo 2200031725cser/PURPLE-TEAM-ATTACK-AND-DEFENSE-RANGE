@@ -1,0 +1,66 @@
+# Nmap 7.99 scan initiated Fri Nov 27 17:23:05 2026 as: /usr/lib/nmap/nmap -sV -p 80,443 --script http-title,http-server-header,http-methods,ssl-cert,ssl-enum-ciphers -oA /home/kali/RED_TEAM/01_reconnaissance/web_security_scan 192.168.50.10
+Nmap scan report for 192.168.50.10
+Host is up (0.0011s latency).
+
+PORT    STATE SERVICE  VERSION
+80/tcp  open  http     nginx
+| http-methods: 
+|_  Supported Methods: GET HEAD POST OPTIONS
+|_http-title: Did not follow redirect to https://192.168.50.10/
+443/tcp open  ssl/http nginx
+| ssl-cert: Subject: commonName=192.168.50.10/organizationName=PurpleTeam/stateOrProvinceName=Telangana/countryName=IN
+| Subject Alternative Name: IP Address:192.168.50.10, IP Address:192.168.56.101, DNS:localhost
+| Issuer: commonName=192.168.50.10/organizationName=PurpleTeam/stateOrProvinceName=Telangana/countryName=IN
+| Public Key type: rsa
+| Public Key bits: 2048
+| Signature Algorithm: sha256WithRSAEncryption
+| Not valid before: 2026-11-25T16:13:47
+| Not valid after:  2027-11-25T16:13:47
+| MD5:     16b3 9d80 828d cae5 244c 949d f24f d4f1
+| SHA-1:   358f 010a 2221 2d60 f73b f1a1 2ad2 52db 68e9 a88b
+|_SHA-256: edad fb91 8ac2 e9ce bc10 1fe0 f29e a49e 7437 fd5d 2820 e971 81b2 123f cf86 a861
+| ssl-enum-ciphers: 
+|   TLSv1.2: 
+|     ciphers: 
+|       TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384 (ecdh_x25519) - A
+|       TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256 (ecdh_x25519) - A
+|       TLS_ECDHE_RSA_WITH_ARIA_256_GCM_SHA384 (ecdh_x25519) - A
+|       TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256 (ecdh_x25519) - A
+|       TLS_ECDHE_RSA_WITH_ARIA_128_GCM_SHA256 (ecdh_x25519) - A
+|       TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA384 (ecdh_x25519) - A
+|       TLS_ECDHE_RSA_WITH_CAMELLIA_256_CBC_SHA384 (ecdh_x25519) - A
+|       TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256 (ecdh_x25519) - A
+|       TLS_ECDHE_RSA_WITH_CAMELLIA_128_CBC_SHA256 (ecdh_x25519) - A
+|       TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA (ecdh_x25519) - A
+|       TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA (ecdh_x25519) - A
+|       TLS_RSA_WITH_AES_256_GCM_SHA384 (rsa 2048) - A
+|       TLS_RSA_WITH_AES_256_CCM (rsa 2048) - A
+|       TLS_RSA_WITH_ARIA_256_GCM_SHA384 (rsa 2048) - A
+|       TLS_RSA_WITH_AES_128_GCM_SHA256 (rsa 2048) - A
+|       TLS_RSA_WITH_AES_128_CCM (rsa 2048) - A
+|       TLS_RSA_WITH_ARIA_128_GCM_SHA256 (rsa 2048) - A
+|       TLS_RSA_WITH_AES_256_CBC_SHA256 (rsa 2048) - A
+|       TLS_RSA_WITH_CAMELLIA_256_CBC_SHA256 (rsa 2048) - A
+|       TLS_RSA_WITH_AES_128_CBC_SHA256 (rsa 2048) - A
+|       TLS_RSA_WITH_CAMELLIA_128_CBC_SHA256 (rsa 2048) - A
+|       TLS_RSA_WITH_AES_256_CBC_SHA (rsa 2048) - A
+|       TLS_RSA_WITH_CAMELLIA_256_CBC_SHA (rsa 2048) - A
+|       TLS_RSA_WITH_AES_128_CBC_SHA (rsa 2048) - A
+|       TLS_RSA_WITH_CAMELLIA_128_CBC_SHA (rsa 2048) - A
+|     compressors: 
+|       NULL
+|     cipher preference: server
+|   TLSv1.3: 
+|     ciphers: 
+|       TLS_AKE_WITH_AES_256_GCM_SHA384 (X25519MLKEM768) - A
+|       TLS_AKE_WITH_CHACHA20_POLY1305_SHA256 (X25519MLKEM768) - A
+|       TLS_AKE_WITH_AES_128_GCM_SHA256 (X25519MLKEM768) - A
+|     cipher preference: server
+|_  least strength: A
+|_http-title: Purple Team Lab
+| http-methods: 
+|_  Supported Methods: GET HEAD
+MAC Address: 08:00:27:46:16:05 (Oracle VirtualBox virtual NIC)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Fri Nov 27 17:23:18 2026 -- 1 IP address (1 host up) scanned in 13.50 seconds

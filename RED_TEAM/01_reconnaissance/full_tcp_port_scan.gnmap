@@ -1,0 +1,4 @@
+# Nmap 7.99 scan initiated Fri Nov 27 17:36:52 2026 as: /usr/lib/nmap/nmap -p- -T3 --open -oA /home/kali/RED_TEAM/01_reconnaissance/full_tcp_port_scan 192.168.50.10
+Host: 192.168.50.10 ()	Status: Up
+Host: 192.168.50.10 ()	Ports: 22/open/tcp//ssh///, 80/open/tcp//http///, 443/open/tcp//https///	Ignored State: closed (65532)
+# Nmap done at Fri Nov 27 17:36:56 2026 -- 1 IP address (1 host up) scanned in 3.50 seconds
